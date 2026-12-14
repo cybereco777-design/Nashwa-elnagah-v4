@@ -1,0 +1,38 @@
+{
+  "chime_soft": {
+    "label": "رنين هادئ",
+    "cat": "tone"
+  },
+  "bell": {
+    "label": "جرس",
+    "cat": "tone"
+  },
+  "soft_drop": {
+    "label": "قطرة ناعمة",
+    "cat": "tone"
+  },
+  "alarm_beep": {
+    "label": "منبه تقليدي (بيب)",
+    "cat": "alarm"
+  },
+  "alarm_digital": {
+    "label": "منبه رقمي",
+    "cat": "alarm"
+  },
+  "alarm_rising": {
+    "label": "منبه تصاعدي",
+    "cat": "alarm"
+  },
+  "adhan_haram": {
+    "label": "أذان المسجد الحرام - الشيخ محمد رمضان سعد",
+    "cat": "adhan"
+  },
+  "adhan_qatami": {
+    "label": "أذان الشيخ ناصر القطامي",
+    "cat": "adhan"
+  },
+  "adhan_jalal": {
+    "label": "أذان القارئ أحمد جلال يحيى",
+    "cat": "adhan"
+  }
+}

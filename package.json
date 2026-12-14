@@ -1,0 +1,24 @@
+{
+  "name": "islamic-task-manager",
+  "version": "2.0.0",
+  "private": true,
+  "description": "نحو النجاح - تنبيهات الصلاة والأذكار والمهام",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "setup": "bash scripts/setup-android.sh",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/geolocation": "^6.0.1",
+    "@capacitor/local-notifications": "^6.1.0",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

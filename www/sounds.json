@@ -1,0 +1,56 @@
+[
+ {
+  "key": "adhan_haram",
+  "file": "adhan_haram.mp3",
+  "label": "أذان المسجد الحرام - الشيخ محمد رمضان سعد",
+  "cat": "adhan"
+ },
+ {
+  "key": "adhan_jalal",
+  "file": "adhan_jalal.mp3",
+  "label": "أذان القارئ أحمد جلال يحيى",
+  "cat": "adhan"
+ },
+ {
+  "key": "adhan_qatami",
+  "file": "adhan_qatami.mp3",
+  "label": "أذان الشيخ ناصر القطامي",
+  "cat": "adhan"
+ },
+ {
+  "key": "alarm_beep",
+  "file": "alarm_beep.wav",
+  "label": "منبه تقليدي (بيب)",
+  "cat": "alarm"
+ },
+ {
+  "key": "alarm_digital",
+  "file": "alarm_digital.wav",
+  "label": "منبه رقمي",
+  "cat": "alarm"
+ },
+ {
+  "key": "alarm_rising",
+  "file": "alarm_rising.wav",
+  "label": "منبه تصاعدي",
+  "cat": "alarm"
+ },
+ {
+  "key": "bell",
+  "file": "bell.wav",
+  "label": "جرس",
+  "cat": "tone"
+ },
+ {
+  "key": "chime_soft",
+  "file": "chime_soft.wav",
+  "label": "رنين هادئ",
+  "cat": "tone"
+ },
+ {
+  "key": "soft_drop",
+  "file": "soft_drop.wav",
+  "label": "قطرة ناعمة",
+  "cat": "tone"
+ }
+]

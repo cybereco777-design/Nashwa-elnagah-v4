@@ -1,0 +1,13 @@
+{
+  "appId": "com.cybertech.islamictasks",
+  "appName": "نحو النجاح",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
