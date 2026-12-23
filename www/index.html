@@ -6,6 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#041a14">
 <title>نحو النجاح</title>
+<meta name="description" content="نحو النجاح - تنبيهات الصلاة والأذكار والمهام">
+<meta property="og:title" content="نحو النجاح">
+<meta property="og:description" content="نحو النجاح - تنبيهات الصلاة والأذكار والمهام">
 <style>
 :root{
   --bg1:#052e16; --bg2:#0f3d3a; --bg3:#12305e;
@@ -236,6 +239,83 @@ details.sec{margin-bottom:10px}
 .swatches{display:flex;gap:12px;margin:10px 0}
 .swatches button{width:38px;height:38px;border-radius:50%;border:3px solid transparent;outline:1px solid var(--line)}
 .swatches button.on{border-color:var(--txt)}
+/* ===== تحسين التبويبات والميزات الجديدة ===== */
+.tabs button{font-size:.68rem;padding:0 2px;gap:1px}
+.tabs svg{width:21px;height:21px}
+.quickrow{display:flex;gap:8px;align-items:center}
+.quickrow input[type=text]{flex:1;min-width:0}
+.quickrow .btn{flex-shrink:0;padding:0 14px;min-height:48px}
+.fbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.fbar .chip{min-height:36px;padding:0 12px;font-size:.82rem}
+.note-card{background:var(--card2);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:12px}
+.note-head{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px}
+.note-title{flex:1;min-width:0;font-weight:800;font-size:1.02rem;word-break:break-word}
+.note-body{font-size:.88rem;color:var(--soft);white-space:pre-wrap;word-break:break-word;margin-bottom:10px;line-height:1.65}
+.note-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.nstat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 4px;text-align:center}
+.nstat b{display:block;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.nstat span{font-size:.7rem;color:var(--soft)}
+.nitem{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:8px}
+.nitem.st-done{border-color:color-mix(in srgb,#10b981 50%,var(--line));background:color-mix(in srgb,#10b981 12%,var(--card))}
+.nitem.st-not_done{border-color:color-mix(in srgb,#ef4444 45%,var(--line));background:color-mix(in srgb,#ef4444 10%,var(--card))}
+.nitem.st-doing{border-color:color-mix(in srgb,#f59e0b 45%,var(--line));background:color-mix(in srgb,#f59e0b 10%,var(--card))}
+.nitem.st-postponed{border-color:color-mix(in srgb,#3b82f6 45%,var(--line));background:color-mix(in srgb,#3b82f6 10%,var(--card))}
+.nitem-top{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.nitem-txt{flex:1;min-width:0;font-weight:600;word-break:break-word}
+.nitem.st-done .nitem-txt{text-decoration:line-through;opacity:.75}
+.stbtns{display:flex;flex-wrap:wrap;gap:6px}
+.stbtn{flex:1 1 auto;min-width:70px;min-height:34px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--txt);font-size:.76rem;font-weight:700;padding:0 8px}
+.stbtn.on.st-done{background:#10b981;color:#fff;border-color:transparent}
+.stbtn.on.st-not_done{background:#ef4444;color:#fff;border-color:transparent}
+.stbtn.on.st-doing{background:#f59e0b;color:#fff;border-color:transparent}
+.stbtn.on.st-postponed{background:#3b82f6;color:#fff;border-color:transparent}
+.note-add{display:flex;gap:8px;margin-top:10px}
+.note-add input[type=text]{flex:1;min-width:0;min-height:42px;font-size:.92rem}
+.note-add .btn{min-height:42px;padding:0 14px;font-size:.88rem;flex-shrink:0}
+textarea.note-ta{font:inherit;font-size:15px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:10px 14px;outline:none;width:100%;min-height:70px;resize:vertical;margin-bottom:10px}
+textarea.note-ta:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.preset-grp{font-size:.82rem;color:var(--soft);margin:10px 0 6px;font-weight:700}
+#presets .btn,#presetsTimeless .btn{margin:0 0 6px 6px}
+.rec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.rec-box{background:rgba(0,0,0,.18);border:1px solid var(--line);border-radius:16px;padding:10px 4px;text-align:center}
+body.light .rec-box{background:rgba(255,255,255,.72)}
+.rec-box b{display:block;font-size:1.55rem;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--gold)}
+.rec-box span{font-size:.74rem;color:var(--soft)}
+.rec-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.rstat{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center}
+.rstat b{display:block;font-size:1.15rem;color:var(--txt)}
+.rstat span{font-size:.76rem;color:var(--soft)}
+.sav-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.sav-grid .field{margin-bottom:0}
+input[type=number],input[type=datetime-local]{font:inherit;font-size:15px;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:0 12px;min-height:44px;outline:none;width:100%}
+body:not(.light) input[type=datetime-local]{color-scheme:dark}
+body.light input[type=datetime-local]{color-scheme:light}
+.miles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.mile{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:8px 10px;font-size:.84rem;opacity:.62}
+.mile.ok{opacity:1;border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--card2))}
+.mile b{display:block;font-size:.86rem}
+.mile small{color:var(--soft);font-size:.72rem}
+.breath-wrap{text-align:center;padding:14px 8px}
+.breath-orb{width:132px;height:132px;border-radius:50%;margin:8px auto 12px;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,var(--acc),var(--acc2) 72%);color:#fff;font-weight:800;
+  box-shadow:0 0 0 10px color-mix(in srgb,var(--acc) 18%,transparent);transition:transform 3.8s ease-in-out}
+.breath-orb.in{transform:scale(1.22)}
+.breath-orb.hold{transform:scale(1.22)}
+.breath-orb.out{transform:scale(.88)}
+.breath-orb b{display:block;font-size:1.1rem}
+.breath-orb small{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.urge-list{display:grid;gap:6px;margin:10px 0}
+.urge-item{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.88rem}
+.log-row{display:flex;align-items:flex-start;gap:8px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:8px}
+.log-row .lbody{flex:1;min-width:0}
+.log-row .lmeta{font-size:.74rem;color:var(--soft);margin-bottom:2px}
+.log-row .ltxt{font-size:.9rem;word-break:break-word}
+.inline-panel{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:12px}
+.inline-panel .row{margin-top:8px;flex-wrap:nowrap}
+.inline-panel .btn{flex:1}
+.btn.warn{background:linear-gradient(100deg,#f59e0b,#d97706);box-shadow:0 6px 16px rgba(245,158,11,.25)}
+.rec-badge{display:inline-flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--acc) 22%,var(--card));border:1px solid var(--acc);border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:700;margin-top:6px}
+.tbadge{display:inline-block;font-size:.72rem;color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:99px;padding:1px 8px;margin-inline-start:6px}
 </style>
 </head>
 <body>
@@ -291,16 +371,89 @@ details.sec{margin-bottom:10px}
   <!-- ======== المهام ======== -->
   <section class="page" id="pgTasks">
     <div class="card addbox">
-      <h2>➕ مهمة جديدة</h2>
+      <h2>⚡ مهمة يومية سريعة (بدون وقت)</h2>
+      <div class="quickrow">
+        <input type="text" id="quickDaily" placeholder="مثال: قراءة ورد من القرآن، رياضة..." maxlength="200" enterkeyhint="done">
+        <button class="btn" id="quickDailyBtn">إضافة</button>
+      </div>
+      <div class="small" style="margin-top:6px">تُضاف تلقائياً كمهمة يومية متكررة بدون وقت محدد.</div>
+    </div>
+
+    <div class="card addbox">
+      <h2>➕ مهمة جديدة (بوقت أو تكرار)</h2>
       <input type="text" id="newTask" placeholder="اكتب المهمة هنا..." maxlength="200" enterkeyhint="done">
       <div id="newSched"></div>
       <button class="btn full" id="addBtn">إضافة</button>
     </div>
-    <details class="card"><summary>🕌 تذكيرات إسلامية جاهزة</summary><div id="presets"></div></details>
+    <details class="card">
+      <summary>🕌 تذكيرات ومهام يومية جاهزة</summary>
+      <div class="preset-grp">مهام يومية بدون وقت</div>
+      <div id="presetsTimeless"></div>
+      <div class="preset-grp">تذكيرات بوقت محدد</div>
+      <div id="presets"></div>
+    </details>
     <div class="card">
       <h2>المهام (<span id="count">0</span>)</h2>
+      <div class="fbar" id="taskFilter">
+        <button type="button" class="chip on" data-tf="all">الكل</button>
+        <button type="button" class="chip" data-tf="timeless">يومية بدون وقت</button>
+        <button type="button" class="chip" data-tf="timed">بوقت محدد</button>
+      </div>
       <div id="tasks"></div>
     </div>
+  </section>
+
+  <!-- ======== المذكرة ======== -->
+  <section class="page" id="pgNotes">
+    <div class="card">
+      <h2>ملخص مهام المذكرة</h2>
+      <div class="note-stats" id="noteStats"></div>
+      <progress id="noteProg" max="1" value="0" style="width:100%;margin:0"></progress>
+    </div>
+
+    <div class="card addbox">
+      <h2>📝 مذكرة جديدة</h2>
+      <input type="text" id="newNoteTitle" placeholder="عنوان المذكرة (مثال: خطة اليوم)" maxlength="120" style="margin-bottom:8px">
+      <textarea class="note-ta" id="newNoteBody" placeholder="ملاحظة عامة (اختياري)..." maxlength="2000"></textarea>
+      <div class="quickrow" style="margin-bottom:10px">
+        <input type="text" id="newNoteItem" placeholder="أول مهمة داخل المذكرة (اختياري)..." maxlength="200">
+      </div>
+      <button class="btn full" id="addNoteBtn">إنشاء مذكرة</button>
+    </div>
+
+    <div class="fbar" id="noteFilter">
+      <button type="button" class="chip on" data-nf="all">الكل</button>
+      <button type="button" class="chip" data-nf="done">✓ منجزة</button>
+      <button type="button" class="chip" data-nf="not_done">✕ لم تنجز</button>
+      <button type="button" class="chip" data-nf="doing">⏳ قيد التنفيذ</button>
+      <button type="button" class="chip" data-nf="postponed">↷ مؤجلة</button>
+    </div>
+
+    <div id="notesList"></div>
+  </section>
+
+  <!-- ======== التعافي ======== -->
+  <section class="page" id="pgRecovery">
+    <div class="seg" id="recTabs" style="margin-bottom:14px">
+      <button type="button" data-tr="smoking" class="on">🚭 التدخين</button>
+      <button type="button" data-tr="habit">🛡️ العادة السيئة</button>
+    </div>
+
+    <div class="card hero" id="recHero"></div>
+
+    <div class="card" id="recUrgeCard">
+      <div class="row" style="align-items:center;justify-content:space-between;flex-wrap:nowrap">
+        <h2 style="margin:0">🆘 عند الشعور برغبة</h2>
+        <button type="button" class="btn warn sm" id="urgeToggleBtn">أشعر برغبة الآن</button>
+      </div>
+      <div id="urgePanel" hidden></div>
+    </div>
+
+    <div class="card" id="recSavingsCard" hidden></div>
+
+    <div class="card" id="recMilesCard"></div>
+
+    <div class="card" id="recJournalCard"></div>
   </section>
 
   <!-- ======== الأذكار ======== -->
@@ -322,6 +475,8 @@ details.sec{margin-bottom:10px}
 <nav class="tabs">
   <button class="on" data-pg="Home"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>المواقيت</button>
   <button data-pg="Tasks"><span><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="4"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span>المهام</button>
+  <button data-pg="Notes"><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>المذكرة</button>
+  <button data-pg="Recovery"><span><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>التعافي</button>
   <button data-pg="Azkar"><span><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h6v18H6a2 2 0 01-2-2zM20 5a2 2 0 00-2-2h-6v18h6a2 2 0 002-2z"/></svg></span>الأذكار</button>
 </nav>
 
@@ -1105,16 +1260,30 @@ function schedPicker(init) {
   };
 }
 
+var taskFilter = 'all';
+function isTimelessDaily(tk) { return tk.repeat === 'daily' && !tk.time; }
 function renderTasks() {
-  var box = $('tasks'); box.textContent = ''; $('count').textContent = tasks.length;
-  if (!tasks.length) {
-    box.appendChild(el('div', { 'class': 'empty' }, [el('div', { text: '📝', style: 'font-size:3rem' }), el('div', { text: 'لا توجد مهام. أضف مهمة جديدة!' })]));
+  var box = $('tasks'); box.textContent = '';
+  var filtered = tasks.filter(function (tk) {
+    if (taskFilter === 'timeless') return isTimelessDaily(tk);
+    if (taskFilter === 'timed') return !!tk.time;
+    return true;
+  });
+  $('count').textContent = taskFilter === 'all' ? tasks.length : (filtered.length + '/' + tasks.length);
+  if (!filtered.length) {
+    var emsg = taskFilter === 'timeless' ? 'لا توجد مهام يومية بدون وقت بعد. أضفها من الصندوق العلوي!'
+      : taskFilter === 'timed' ? 'لا توجد مهام بوقت محدد.' : 'لا توجد مهام. أضف مهمة جديدة!';
+    box.appendChild(el('div', { 'class': 'empty' }, [el('div', { text: '📝', style: 'font-size:3rem' }), el('div', { text: emsg })]));
     return;
   }
-  var due = tasks.filter(function (x) { return isDueToday(x, new Date()); }), n = due.filter(isDone).length;
+  var due = filtered.filter(function (x) { return isDueToday(x, new Date()); }), n = due.filter(isDone).length;
   if (due.length) box.appendChild(el('div', {}, [el('div', { text: 'أنجزت ' + n + ' من ' + due.length + ' اليوم' }),
     el('progress', { max: due.length, value: n, style: 'width:100%' })]));
-  tasks.slice().sort(function (a, b) { return (isDone(a) - isDone(b)) || (a.time || '99').localeCompare(b.time || '99'); }).forEach(function (tk) {
+  filtered.slice().sort(function (a, b) {
+    var da = isDone(a) - isDone(b);
+    if (da) return da;
+    return (a.time || '99').localeCompare(b.time || '99');
+  }).forEach(function (tk) {
     if (editingId === tk.id) {
       var ti = el('input', { type: 'text', value: tk.text, maxlength: 200 });
       var pk = schedPicker(tk);
@@ -1129,9 +1298,12 @@ function renderTasks() {
       return;
     }
     var done = isDone(tk);
+    var timeless = isTimelessDaily(tk);
+    var metaKids = [el('span', { text: (isOverdue(tk) ? '⚠️ فات موعدها · ' : tk.time ? '🔔 ' : '🔁 ') + repeatLabel(tk) })];
+    if (timeless) metaKids.push(el('span', { 'class': 'tbadge', text: 'بدون وقت' }));
     box.appendChild(el('div', { 'class': 'task' + (done ? ' done' : '') }, [
       el('button', { 'class': 'tick', 'aria-label': 'إنجاز', text: done ? '✓' : '', onclick: function () { tk.doneKey = done ? null : periodKey(tk, new Date()); persistTasks(); } }),
-      el('div', { 'class': 'tbody' }, [el('div', { 'class': 'tt', text: tk.text }), el('div', { 'class': 'tmeta', style: isOverdue(tk) ? 'color:#fca5a5' : '', text: (isOverdue(tk) ? '⚠️ فات موعدها · ' : tk.time ? '🔔 ' : '🔁 ') + repeatLabel(tk) })]),
+      el('div', { 'class': 'tbody' }, [el('div', { 'class': 'tt', text: tk.text }), el('div', { 'class': 'tmeta', style: isOverdue(tk) ? 'color:#fca5a5' : '' }, metaKids)]),
       el('div', { 'class': 'tacts' }, [
         iconBtn('edit', 'تعديل', ICON_EDIT, function () { editingId = tk.id; renderTasks(); }),
         iconBtn('del', 'حذف', ICON_DEL, function () { removeTask(tk); })
@@ -1164,14 +1336,16 @@ function renderTasbih() {
     seg.appendChild(el('button', { 'class': i === tasbih.step ? 'on' : '', text: st.s, onclick: function () { tasbih.step = i; tasbih.count = 0; save('islamicTasbih', tasbih); renderTasbih(); } }));
   });
 }
-function renderAll() { renderClock(); renderDates(); renderPrayers(); renderTasks(); renderSettings(); renderLoc(); renderTasbih(); }
+function renderAll() { renderClock(); renderDates(); renderPrayers(); renderTasks(); renderNotes(); renderRecovery(); renderSettings(); renderLoc(); renderTasbih(); }
 
 /* ================= الواجهة: تنقل وقائمة ================= */
-var TITLES = { Home: 'مواقيت الصلاة', Tasks: 'المهام اليومية', Azkar: 'الأذكار والمسبحة' };
+var TITLES = { Home: 'مواقيت الصلاة', Tasks: 'المهام اليومية', Notes: 'مذكرة المهام', Recovery: 'التعافي من الإدمان', Azkar: 'الأذكار والمسبحة' };
 function showPage(n) {
-  ['Home', 'Tasks', 'Azkar'].forEach(function (p) { $('pg' + p).classList.toggle('on', p === n); });
+  ['Home', 'Tasks', 'Notes', 'Recovery', 'Azkar'].forEach(function (p) { $('pg' + p).classList.toggle('on', p === n); });
   document.querySelectorAll('.tabs button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-pg') === n); });
   $('barTitle').textContent = TITLES[n]; $('main').scrollTop = 0;
+  if (n === 'Recovery') updateRecClock();
+  if (n === 'Notes') renderNotes();
 }
 document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { showPage(b.getAttribute('data-pg')); }); });
 
@@ -1192,6 +1366,23 @@ $('scrim').addEventListener('click', function () { closeDrawer(false); });
 window.addEventListener('popstate', function () { if (drawerOpen) closeDrawer(true); });
 
 /* ================= أحداث ================= */
+function addQuickDaily() {
+  var inp = $('quickDaily'), v = inp.value.trim(); if (!v) return;
+  tasks.push({ id: Date.now(), text: v, time: '', repeat: 'daily', wday: new Date().getDay(), mday: new Date().getDate(), month: new Date().getMonth() + 1, date: dayKey(new Date()), doneKey: null });
+  inp.value = ''; inp.blur();
+  persistTasks();
+  showToast('تمت الإضافة', 'مهمة يومية بدون وقت: ' + v);
+}
+$('quickDailyBtn').addEventListener('click', addQuickDaily);
+$('quickDaily').addEventListener('keydown', function (e) { if (e.key === 'Enter') addQuickDaily(); });
+document.querySelectorAll('#taskFilter button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    taskFilter = b.getAttribute('data-tf');
+    document.querySelectorAll('#taskFilter button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    renderTasks();
+  });
+});
+
 var newPicker = schedPicker();
 $('newSched').appendChild(newPicker.node);
 function addTask() {
@@ -1289,7 +1480,7 @@ window.addEventListener('focus', onResume);
 /* ================= التشغيل ================= */
 async function init() {
   renderAll();
-  setInterval(function () { var n = renderClock(); webCheck(n); }, 1000);
+  setInterval(function () { var n = renderClock(); updateRecClock(); webCheck(n); }, 1000);
   setInterval(function () { renderPrayers(); renderDates(); if (editingId === null) renderTasks(); }, 60000);
 
   if (LN) { try {
@@ -1314,7 +1505,7 @@ async function init() {
   var rep = await permissionReport(); if (rep) setStatus(rep);
   requestSchedule();
 }
-var BKEYS = ['islamicTasks', 'islamicSettings', 'islamicTasbih'];
+var BKEYS = ['islamicTasks', 'islamicSettings', 'islamicTasbih', 'islamicNotes', 'islamicRecovery'];
 $('expBtn').addEventListener('click', async function () {
   var data = {}; BKEYS.forEach(function (k) { data[k] = load(k, null); });
   var text = JSON.stringify(data), name = 'najah-backup-' + dayKey(new Date()) + '.json';
@@ -1334,6 +1525,14 @@ $('impFile').addEventListener('change', async function () {
     location.reload();
   } catch (e) { showToast('خطأ', 'ملف النسخة غير صالح'); }
   finally { this.value = ''; }
+});
+['قراءة ورد من القرآن', 'أذكار الصباح والمساء', 'شرب 8 أكواب ماء', 'المشي أو الرياضة', 'بر الوالدين', 'صدقة ولو يسيرة', 'الاستغفار 100 مرة', 'ترتيب المكان'].forEach(function (name, i) {
+  $('presetsTimeless').appendChild(el('button', { 'class': 'btn gray sm', text: '+ ' + name, onclick: function () {
+    if (tasks.some(function (t) { return t.text === name; })) return showToast('موجود', 'هذه المهمة مضافة من قبل');
+    tasks.push({ id: Date.now() + 100 + i, text: name, repeat: 'daily', wday: 0, time: '', mday: 1, month: 1, date: '', doneKey: null });
+    persistTasks();
+    showToast('تمت الإضافة', name + ' (يومية بدون وقت)');
+  } }));
 });
 [['سورة الكهف (الجمعة)', 'weekly', 5, '09:00'], ['نية صيام الاثنين', 'weekly', 0, '20:00'], ['نية صيام الخميس', 'weekly', 3, '20:00'],
  ['صلاة الضحى', 'daily', 0, '09:30'], ['قيام الليل', 'daily', 0, '03:30']].forEach(function (x, i) {
@@ -1398,6 +1597,561 @@ var DAILY = [
     $('swatches').appendChild(b);
   });
 })();
+/* ================= المذكرة (Notes) ================= */
+var NOTE_STATUSES = [
+  { key: 'done', label: '✓ منجزة' },
+  { key: 'not_done', label: '✕ لم تنجز' },
+  { key: 'doing', label: '⏳ قيد التنفيذ' },
+  { key: 'postponed', label: '↷ مؤجلة' }
+];
+var notes = load('islamicNotes', []);
+if (!Array.isArray(notes)) notes = [];
+var noteFilter = 'all', editingNoteId = null, editingNoteItem = null;
+function saveNotes() { save('islamicNotes', notes); renderNotes(); }
+function statusLabel(st) {
+  for (var i = 0; i < NOTE_STATUSES.length; i++) if (NOTE_STATUSES[i].key === st) return NOTE_STATUSES[i].label;
+  return 'لم تُحدَّد';
+}
+function addNote() {
+  var title = $('newNoteTitle').value.trim();
+  var body = $('newNoteBody').value.trim();
+  var firstItem = $('newNoteItem').value.trim();
+  if (!title && !body && !firstItem) { showToast('تنبيه', 'اكتب عنوان المذكرة أو مهمة واحدة على الأقل'); return; }
+  var items = firstItem ? [{ id: Date.now() + 1, text: firstItem, status: 'pending' }] : [];
+  notes.unshift({ id: Date.now(), title: title || 'مذكرة بدون عنوان', body: body, createdAt: Date.now(), updatedAt: Date.now(), items: items });
+  $('newNoteTitle').value = ''; $('newNoteBody').value = ''; $('newNoteItem').value = '';
+  saveNotes();
+  showToast('تم الحفظ', 'تم إنشاء المذكرة بنجاح');
+}
+$('addNoteBtn').addEventListener('click', addNote);
+$('newNoteTitle').addEventListener('keydown', function (e) { if (e.key === 'Enter') addNote(); });
+$('newNoteItem').addEventListener('keydown', function (e) { if (e.key === 'Enter') addNote(); });
+document.querySelectorAll('#noteFilter button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    noteFilter = b.getAttribute('data-nf');
+    document.querySelectorAll('#noteFilter button').forEach(function (x) { x.classList.toggle('on', x === b); });
+    renderNotes();
+  });
+});
+
+function removeNote(nt) {
+  if (!confirm('حذف المذكرة: ' + nt.title + '؟')) return;
+  notes = notes.filter(function (x) { return x.id !== nt.id; }); saveNotes();
+  var t = el('div', { 'class': 'card' }, [el('button', { 'class': 'btn full', text: 'تراجع عن حذف المذكرة', onclick: function () { notes.unshift(nt); saveNotes(); t.remove(); } })]);
+  $('toasts').appendChild(t); setTimeout(function () { t.remove(); }, 6000);
+}
+
+function renderNotes() {
+  var box = $('notesList'); if (!box) return;
+  var counts = { total: 0, done: 0, not_done: 0, doing: 0, postponed: 0 };
+  notes.forEach(function (nt) {
+    (nt.items || []).forEach(function (it) {
+      counts.total++;
+      if (counts[it.status] != null) counts[it.status]++;
+    });
+  });
+  var sb = $('noteStats'); sb.textContent = '';
+  [['done', 'منجزة', '#10b981'], ['doing', 'قيد التنفيذ', '#f59e0b'], ['not_done', 'لم تنجز', '#ef4444'], ['postponed', 'مؤجلة', '#3b82f6']].forEach(function (s) {
+    sb.appendChild(el('div', { 'class': 'nstat' }, [
+      el('b', { text: String(counts[s[0]]), style: 'color:' + s[2] }),
+      el('span', { text: s[1] })
+    ]));
+  });
+  var prog = $('noteProg');
+  prog.max = Math.max(1, counts.total);
+  prog.value = counts.done;
+
+  box.textContent = '';
+  if (!notes.length) {
+    box.appendChild(el('div', { 'class': 'card empty' }, [
+      el('div', { text: '📒', style: 'font-size:3rem' }),
+      el('div', { text: 'لا توجد مذكرات بعد. أنشئ مذكرتك الأولى!' }),
+      el('div', { style: 'margin-top:12px' }, [
+        el('button', { 'class': 'btn sm', text: 'ابدأ بمذكرة نموذجية', onclick: function () {
+          notes.push({
+            id: Date.now(), title: 'مهام اليوم', body: 'راجع كل مهمة واضغط على حالتها:', createdAt: Date.now(), updatedAt: Date.now(),
+            items: [
+              { id: Date.now() + 1, text: 'مراجعة الدرس أو العمل الأساسي', status: 'doing' },
+              { id: Date.now() + 2, text: 'الاتصال بالعائلة والاطمئنان', status: 'done' },
+              { id: Date.now() + 3, text: 'إنهاء الأوراق المطلوبة', status: 'not_done' },
+              { id: Date.now() + 4, text: 'تنظيم المصاريف الأسبوعية', status: 'postponed' }
+            ]
+          });
+          saveNotes();
+        } })
+      ])
+    ]));
+    return;
+  }
+
+  var shownAny = false;
+  notes.forEach(function (nt) {
+    var items = nt.items || [];
+    var visibleItems = noteFilter === 'all' ? items : items.filter(function (it) { return it.status === noteFilter; });
+    if (noteFilter !== 'all' && !visibleItems.length) return;
+    shownAny = true;
+
+    var card = el('div', { 'class': 'note-card' });
+    if (editingNoteId === nt.id) {
+      var ti = el('input', { type: 'text', value: nt.title, maxlength: 120, style: 'margin-bottom:8px' });
+      var ba = el('textarea', { 'class': 'note-ta', maxlength: 2000, placeholder: 'ملاحظة عامة...' });
+      ba.value = nt.body || '';
+      card.appendChild(ti);
+      card.appendChild(ba);
+      card.appendChild(el('div', { 'class': 'row', style: 'flex-wrap:nowrap' }, [
+        el('button', { 'class': 'btn sm', text: 'حفظ', onclick: function () {
+          nt.title = ti.value.trim() || 'مذكرة بدون عنوان';
+          nt.body = ba.value.trim();
+          nt.updatedAt = Date.now();
+          editingNoteId = null; saveNotes();
+        } }),
+        el('button', { 'class': 'btn gray sm', text: 'إلغاء', onclick: function () { editingNoteId = null; renderNotes(); } })
+      ]));
+      box.appendChild(card);
+      return;
+    }
+
+    var doneN = items.filter(function (x) { return x.status === 'done'; }).length;
+    card.appendChild(el('div', { 'class': 'note-head' }, [
+      el('div', { style: 'flex:1;min-width:0' }, [
+        el('div', { 'class': 'note-title', text: nt.title }),
+        el('div', { 'class': 'small', text: items.length ? ('منجزة ' + doneN + ' من ' + items.length) : 'لا توجد مهام داخل هذه المذكرة بعد' })
+      ]),
+      el('div', { 'class': 'tacts' }, [
+        iconBtn('edit', 'تعديل المذكرة', ICON_EDIT, function () { editingNoteId = nt.id; renderNotes(); }),
+        iconBtn('del', 'حذف المذكرة', ICON_DEL, function () { removeNote(nt); })
+      ])
+    ]));
+
+    if (nt.body) card.appendChild(el('div', { 'class': 'note-body', text: nt.body }));
+
+    visibleItems.forEach(function (it) {
+      var stClass = it.status && it.status !== 'pending' ? ' st-' + it.status : '';
+      var itemBox = el('div', { 'class': 'nitem' + stClass });
+      if (editingNoteItem && editingNoteItem.noteId === nt.id && editingNoteItem.itemId === it.id) {
+        var ei = el('input', { type: 'text', value: it.text, maxlength: 200, style: 'margin-bottom:8px;min-height:42px' });
+        itemBox.appendChild(ei);
+        itemBox.appendChild(el('div', { 'class': 'row', style: 'flex-wrap:nowrap' }, [
+          el('button', { 'class': 'btn sm', text: 'حفظ', onclick: function () {
+            var v = ei.value.trim(); if (!v) return;
+            it.text = v; nt.updatedAt = Date.now(); editingNoteItem = null; saveNotes();
+          } }),
+          el('button', { 'class': 'btn gray sm', text: 'إلغاء', onclick: function () { editingNoteItem = null; renderNotes(); } })
+        ]));
+      } else {
+        itemBox.appendChild(el('div', { 'class': 'nitem-top' }, [
+          el('div', { 'class': 'nitem-txt', text: it.text }),
+          el('div', { 'class': 'tacts' }, [
+            iconBtn('edit', 'تعديل', ICON_EDIT, function () { editingNoteItem = { noteId: nt.id, itemId: it.id }; renderNotes(); }),
+            iconBtn('del', 'حذف', ICON_DEL, function () {
+              nt.items = nt.items.filter(function (x) { return x.id !== it.id; });
+              nt.updatedAt = Date.now(); saveNotes();
+            })
+          ])
+        ]));
+        var btnRow = el('div', { 'class': 'stbtns' });
+        NOTE_STATUSES.forEach(function (s) {
+          btnRow.appendChild(el('button', {
+            type: 'button',
+            'class': 'stbtn st-' + s.key + (it.status === s.key ? ' on' : ''),
+            text: s.label,
+            onclick: function () {
+              it.status = it.status === s.key ? 'pending' : s.key;
+              nt.updatedAt = Date.now(); saveNotes();
+            }
+          }));
+        });
+        itemBox.appendChild(btnRow);
+      }
+      card.appendChild(itemBox);
+    });
+
+    var ai = el('input', { type: 'text', placeholder: 'أضف مهمة جديدة داخل المذكرة...', maxlength: 200, enterkeyhint: 'done' });
+    function pushItem() {
+      var v = ai.value.trim(); if (!v) return;
+      if (!nt.items) nt.items = [];
+      nt.items.push({ id: Date.now() + Math.floor(Math.random() * 1000), text: v, status: 'pending' });
+      nt.updatedAt = Date.now();
+      saveNotes();
+    }
+    ai.addEventListener('keydown', function (e) { if (e.key === 'Enter') pushItem(); });
+    card.appendChild(el('div', { 'class': 'note-add' }, [
+      ai,
+      el('button', { type: 'button', 'class': 'btn sm', text: '+ إضافة', onclick: pushItem })
+    ]));
+
+    box.appendChild(card);
+  });
+
+  if (!shownAny) {
+    box.appendChild(el('div', { 'class': 'card empty', text: 'لا توجد عناصر بهذه الحالة حالياً.' }));
+  }
+}
+
+/* ================= التعافي من الإدمان (التدخين والعادة السيئة) ================= */
+var REC_DEF = {
+  activeTrack: 'smoking',
+  tracks: {
+    smoking: {
+      name: 'التدخين', icon: '🚭', startedAt: null, bestMs: 0, relapses: 0, pledgeDay: '',
+      cigsPerDay: 20, packPrice: 200, packSize: 20, currency: 'دج', logs: []
+    },
+    habit: {
+      name: 'العادة السيئة', icon: '🛡️', startedAt: null, bestMs: 0, relapses: 0, pledgeDay: '',
+      logs: []
+    }
+  }
+};
+var MILESTONES = [
+  { label: '24 ساعة', ms: 86400000, tip: 'خطوة البداية الشجاعة' },
+  { label: '3 أيام', ms: 3 * 86400000, tip: 'تجاوز ذروة الأعراض الأولى' },
+  { label: '7 أيام', ms: 7 * 86400000, tip: 'أسبوع كامل من الثبات' },
+  { label: '14 يوماً', ms: 14 * 86400000, tip: 'أسبوعان من النقاء' },
+  { label: '30 يوماً', ms: 30 * 86400000, tip: 'شهر كامل — عادة جديدة' },
+  { label: '90 يوماً', ms: 90 * 86400000, tip: 'إعادة ضبط قوية للدماغ' },
+  { label: '180 يوماً', ms: 180 * 86400000, tip: 'نصف سنة من الحرية' },
+  { label: '365 يوماً', ms: 365 * 86400000, tip: 'عام كامل بفضل الله' }
+];
+var savedRec = load('islamicRecovery', null) || {};
+var recovery = {
+  activeTrack: (savedRec.activeTrack === 'habit' ? 'habit' : 'smoking'),
+  tracks: {
+    smoking: Object.assign({}, REC_DEF.tracks.smoking, (savedRec.tracks && savedRec.tracks.smoking) || {}),
+    habit: Object.assign({}, REC_DEF.tracks.habit, (savedRec.tracks && savedRec.tracks.habit) || {})
+  }
+};
+if (!Array.isArray(recovery.tracks.smoking.logs)) recovery.tracks.smoking.logs = [];
+if (!Array.isArray(recovery.tracks.habit.logs)) recovery.tracks.habit.logs = [];
+function saveRecovery() { save('islamicRecovery', recovery); renderRecovery(); }
+function curTrack() { return recovery.tracks[recovery.activeTrack]; }
+
+var recShowReset = false, recShowStartEdit = false, urgeOpen = false;
+var breathTimer = null, breathSec = 0, breathActive = false;
+
+function toLocalDT(ms) {
+  var d = new Date(ms || Date.now());
+  return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + 'T' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+}
+function fmtDur(ms) {
+  if (!ms || ms < 0) return '0 د';
+  var s = Math.floor(ms / 1000);
+  var d = Math.floor(s / 86400);
+  var h = Math.floor((s % 86400) / 3600);
+  var m = Math.floor((s % 3600) / 60);
+  if (d > 0) return d + ' ي و ' + h + ' س';
+  if (h > 0) return h + ' س و ' + m + ' د';
+  return m + ' د';
+}
+function fmtDateTime(ms) {
+  var d = new Date(ms);
+  return dayKey(d) + ' · ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+}
+
+document.querySelectorAll('#recTabs button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    recovery.activeTrack = b.getAttribute('data-tr');
+    recShowReset = false; recShowStartEdit = false;
+    stopBreath();
+    saveRecovery();
+  });
+});
+
+function stopBreath() {
+  if (breathTimer) { clearInterval(breathTimer); breathTimer = null; }
+  breathActive = false; breathSec = 0;
+  var orb = $('breathOrb');
+  if (orb) { orb.className = 'breath-orb'; orb.textContent = ''; orb.appendChild(el('div', {}, [el('b', { text: 'تنفّس' }), el('small', { text: '60' })])); }
+  var btn = $('breathStartBtn'); if (btn) btn.textContent = 'بدء تمرين التنفس (60 ث)';
+}
+function toggleBreath() {
+  if (breathActive) { stopBreath(); return; }
+  breathActive = true; breathSec = 60;
+  var btn = $('breathStartBtn'); if (btn) btn.textContent = 'إيقاف التمرين';
+  function tick() {
+    var orb = $('breathOrb'); if (!orb) { stopBreath(); return; }
+    if (breathSec <= 0) {
+      stopBreath();
+      showToast('أحسنت', 'تجاوزت الدقيقة بهدوء، استعن بالله وواصل ثباتك.');
+      return;
+    }
+    var phase = (60 - breathSec) % 12;
+    var label = phase < 4 ? 'شهيق عميق' : phase < 8 ? 'ثبات' : 'زفير بطيء';
+    var cls = phase < 4 ? 'in' : phase < 8 ? 'hold' : 'out';
+    orb.className = 'breath-orb ' + cls;
+    orb.textContent = '';
+    orb.appendChild(el('div', {}, [el('b', { text: label }), el('small', { text: String(breathSec) })]));
+    breathSec--;
+  }
+  tick();
+  breathTimer = setInterval(tick, 1000);
+}
+
+$('urgeToggleBtn').addEventListener('click', function () {
+  urgeOpen = !urgeOpen;
+  if (!urgeOpen) stopBreath();
+  renderUrgePanel();
+});
+
+function renderUrgePanel() {
+  var panel = $('urgePanel'), btn = $('urgeToggleBtn');
+  if (!panel) return;
+  panel.hidden = !urgeOpen;
+  btn.textContent = urgeOpen ? 'إغلاق المساعدة' : 'أشعر برغبة الآن';
+  if (!urgeOpen) return;
+  panel.textContent = '';
+  var isSm = recovery.activeTrack === 'smoking';
+  panel.appendChild(el('div', { 'class': 'breath-wrap' }, [
+    el('div', { 'class': 'small', text: 'الرغبة موجة مؤقتة تمر خلال دقائق — استعن بالله وتنفّس بهدوء:' }),
+    el('div', { 'class': 'breath-orb', id: 'breathOrb' }, [el('div', {}, [el('b', { text: 'تنفّس' }), el('small', { text: '60' })])]),
+    el('button', { type: 'button', 'class': 'btn sm', id: 'breathStartBtn', text: 'بدء تمرين التنفس (60 ث)', onclick: toggleBreath })
+  ]));
+  var alts = isSm
+    ? ['استغفر الله وقل: اللهم أعني على تركه وأبدلني خيراً منه', 'اشرب كوب ماء بارد ببطء', 'غيّر مكانك وابتعد عن أماكن التدخين فوراً', 'توضأ وصلِّ ركعتين أو امشِ 5 دقائق']
+    : ['قل: أعوذ بالله من الشيطان الرجيم، اللهم إني أسألك العفة والثبات', 'أغلق الهاتف/الجهاز وغادر الغرفة فوراً', 'توضأ بماء بارد وغيّر وضعك وجلوسك', 'اشغل نفسك بالذكر أو الرياضة أو الجلوس مع الأهل'];
+  var ul = el('div', { 'class': 'urge-list' });
+  alts.forEach(function (tx) { ul.appendChild(el('div', { 'class': 'urge-item', text: '• ' + tx })); });
+  panel.appendChild(ul);
+  panel.appendChild(el('button', {
+    type: 'button', 'class': 'btn full',
+    text: '✓ تجاوزت الرغبة بفضل الله',
+    onclick: function () {
+      var tr = curTrack();
+      tr.logs.unshift({ id: Date.now(), at: Date.now(), type: 'victory', text: 'تجاوزت لحظة رغبة قوية وثبتُّ بفضل الله' });
+      urgeOpen = false; stopBreath();
+      saveRecovery();
+      showToast('ما شاء الله!', 'انتصار رائع — ثبتك الله وأعانك.');
+    }
+  }));
+}
+
+function updateRecClock() {
+  var pg = $('pgRecovery'); if (!pg || !pg.classList.contains('on')) return;
+  var tr = curTrack();
+  if (!tr || !tr.startedAt) return;
+  var elapsed = Math.max(0, Date.now() - tr.startedAt);
+  var totalSec = Math.floor(elapsed / 1000);
+  var dEl = $('recDays'), hEl = $('recHours'), mEl = $('recMins'), sEl = $('recSecs');
+  if (!dEl) return;
+  dEl.textContent = String(Math.floor(totalSec / 86400));
+  hEl.textContent = pad(Math.floor((totalSec % 86400) / 3600));
+  mEl.textContent = pad(Math.floor((totalSec % 3600) / 60));
+  sEl.textContent = pad(totalSec % 60);
+  if (elapsed > (tr.bestMs || 0)) {
+    var bEl = $('recBest'); if (bEl) bEl.textContent = fmtDur(elapsed);
+  }
+  if (recovery.activeTrack === 'smoking') {
+    var days = elapsed / 86400000;
+    var avoided = Math.floor(days * (tr.cigsPerDay || 0));
+    var money = ((avoided / Math.max(1, tr.packSize || 20)) * (tr.packPrice || 0));
+    var cEl = $('savCigs'), moEl = $('savMoney');
+    if (cEl) cEl.textContent = String(avoided);
+    if (moEl) moEl.textContent = (money >= 100 ? Math.round(money) : money.toFixed(1)) + ' ' + (tr.currency || 'دج');
+  }
+}
+
+function renderRecovery() {
+  var hero = $('recHero'); if (!hero) return;
+  document.querySelectorAll('#recTabs button').forEach(function (b) {
+    b.classList.toggle('on', b.getAttribute('data-tr') === recovery.activeTrack);
+  });
+  var tr = curTrack();
+  var isSm = recovery.activeTrack === 'smoking';
+  var today = dayKey(new Date());
+  var now = Date.now();
+  var elapsed = tr.startedAt ? Math.max(0, now - tr.startedAt) : 0;
+  var best = Math.max(tr.bestMs || 0, elapsed);
+
+  hero.textContent = '';
+  hero.appendChild(el('div', { 'class': 'hcity' }, [el('span', { text: tr.icon + ' التعافي من ' + tr.name })]));
+  if (tr.startedAt) {
+    hero.appendChild(el('div', { 'class': 'small', style: 'margin-top:8px', text: 'مضى على قرارك بفضل الله:' }));
+    hero.appendChild(el('div', { 'class': 'rec-grid' }, [
+      el('div', { 'class': 'rec-box' }, [el('b', { id: 'recDays', text: '0' }), el('span', { text: 'يوم' })]),
+      el('div', { 'class': 'rec-box' }, [el('b', { id: 'recHours', text: '00' }), el('span', { text: 'ساعة' })]),
+      el('div', { 'class': 'rec-box' }, [el('b', { id: 'recMins', text: '00' }), el('span', { text: 'دقيقة' })]),
+      el('div', { 'class': 'rec-box' }, [el('b', { id: 'recSecs', text: '00' }), el('span', { text: 'ثانية' })])
+    ]));
+    hero.appendChild(el('div', { 'class': 'small', text: 'تاريخ البداية: ' + fmtDateTime(tr.startedAt) }));
+    hero.appendChild(el('div', { 'class': 'rec-stats' }, [
+      el('div', { 'class': 'rstat' }, [el('b', { id: 'recBest', text: fmtDur(best) }), el('span', { text: 'أطول مدة صمود' })]),
+      el('div', { 'class': 'rstat' }, [el('b', { text: String(tr.relapses || 0) }), el('span', { text: 'مرات إعادة البدء' })])
+    ]));
+
+    var pledged = tr.pledgeDay === today;
+    hero.appendChild(el('div', { style: 'margin-top:12px' }, [
+      el('button', {
+        type: 'button',
+        'class': 'btn full' + (pledged ? '' : ' blue'),
+        text: pledged ? '✓ عاهدت نفسي اليوم — ثبتك الله' : '🤲 أعاهد نفسي بالثبات اليوم',
+        onclick: function () {
+          if (tr.pledgeDay === today) return;
+          tr.pledgeDay = today;
+          tr.logs.unshift({ id: Date.now(), at: Date.now(), type: 'victory', text: 'جددت عهد اليوم بالابتعاد عن ' + tr.name });
+          saveRecovery();
+          showToast('بارك الله فيك', 'توكّل على الله واستعن به طوال اليوم.');
+        }
+      })
+    ]));
+
+    hero.appendChild(el('div', { 'class': 'row', style: 'margin-top:10px;flex-wrap:nowrap' }, [
+      el('button', { type: 'button', 'class': 'btn gray sm', style: 'flex:1', text: 'تعديل البداية', onclick: function () { recShowStartEdit = !recShowStartEdit; recShowReset = false; renderRecovery(); } }),
+      el('button', { type: 'button', 'class': 'btn red sm', style: 'flex:1', text: 'إعادة ضبط (انتكاسة)', onclick: function () { recShowReset = !recShowReset; recShowStartEdit = false; renderRecovery(); } })
+    ]));
+
+    if (recShowStartEdit) {
+      var edt = el('input', { type: 'datetime-local', value: toLocalDT(tr.startedAt), 'aria-label': 'تاريخ ووقت البداية' });
+      hero.appendChild(el('div', { 'class': 'inline-panel' }, [
+        el('div', { 'class': 'small', style: 'margin-bottom:6px;text-align:right', text: 'عدّل تاريخ ووقت بدء الإقلاع:' }),
+        edt,
+        el('div', { 'class': 'row' }, [
+          el('button', { type: 'button', 'class': 'btn sm', text: 'حفظ التاريخ', onclick: function () {
+            var ms = new Date(edt.value).getTime();
+            if (!ms || ms > Date.now()) { showToast('تنبيه', 'اختر وقتاً صحيحاً في الماضي أو الآن'); return; }
+            tr.startedAt = ms; recShowStartEdit = false; saveRecovery();
+          } }),
+          el('button', { type: 'button', 'class': 'btn gray sm', text: 'إلغاء', onclick: function () { recShowStartEdit = false; renderRecovery(); } })
+        ])
+      ]));
+    }
+
+    if (recShowReset) {
+      var reasonIn = el('input', { type: 'text', placeholder: 'سبب الانتكاسة أو المحفّز للتعلم منه (اختياري)', maxlength: 200 });
+      hero.appendChild(el('div', { 'class': 'inline-panel' }, [
+        el('div', { 'class': 'small', style: 'margin-bottom:8px;text-align:right', text: 'لا تيأس من رحمة الله — التوبة والاستمرار هما طريق النجاح. سيتم حفظ أطول مدة صمود وإعادة العدّاد من الآن.' }),
+        reasonIn,
+        el('div', { 'class': 'row' }, [
+          el('button', { type: 'button', 'class': 'btn red sm', text: 'تأكيد إعادة البدء', onclick: function () {
+            if (elapsed > (tr.bestMs || 0)) tr.bestMs = elapsed;
+            tr.relapses = (tr.relapses || 0) + 1;
+            var rsn = reasonIn.value.trim();
+            tr.logs.unshift({ id: Date.now(), at: Date.now(), type: 'relapse', text: 'إعادة ضبط العدّاد بعد ' + fmtDur(elapsed) + (rsn ? ' — السبب: ' + rsn : '') });
+            tr.startedAt = Date.now();
+            tr.pledgeDay = '';
+            recShowReset = false;
+            saveRecovery();
+            showToast('بداية جديدة', 'أبشر، كل سقوط درس يقربك من التعافي.');
+          } }),
+          el('button', { type: 'button', 'class': 'btn gray sm', text: 'إلغاء', onclick: function () { recShowReset = false; renderRecovery(); } })
+        ])
+      ]));
+    }
+  } else {
+    hero.appendChild(el('div', { style: 'margin:14px 0 10px;font-size:1.1rem;font-weight:700', text: isSm ? 'ابدأ رحلة التخلص من التدخين الآن' : 'ابدأ رحلة التعافي من العادة السيئة الآن' }));
+    hero.appendChild(el('div', { 'class': 'small', style: 'margin-bottom:12px', text: '«وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا»' }));
+    var startDT = el('input', { type: 'datetime-local', value: toLocalDT(Date.now()), 'aria-label': 'وقت البدء', style: 'margin-bottom:10px' });
+    hero.appendChild(el('div', { 'class': 'small', style: 'margin-bottom:6px;text-align:right', text: 'اختر وقت بداية الإقلاع (أو اتركه الآن):' }));
+    hero.appendChild(startDT);
+    hero.appendChild(el('button', {
+      type: 'button', 'class': 'btn full',
+      text: '🚀 ابدأ رحلة التعافي',
+      onclick: function () {
+        var ms = new Date(startDT.value).getTime();
+        if (!ms || ms > Date.now()) ms = Date.now();
+        tr.startedAt = ms;
+        tr.logs.unshift({ id: Date.now(), at: Date.now(), type: 'victory', text: 'بدأت رحلة التعافي من ' + tr.name + ' متوكلاً على الله' });
+        saveRecovery();
+        showToast('مبارك لك القرار', 'نسأل الله لك الثبات والتوفيق.');
+      }
+    }));
+  }
+
+  renderUrgePanel();
+
+  var savCard = $('recSavingsCard');
+  savCard.hidden = !isSm;
+  if (isSm) {
+    savCard.textContent = '';
+    savCard.appendChild(el('h2', { text: '💰 ما وفّرته بترك التدخين' }));
+    var days = elapsed / 86400000;
+    var avoided = Math.floor(days * (tr.cigsPerDay || 0));
+    var money = ((avoided / Math.max(1, tr.packSize || 20)) * (tr.packPrice || 0));
+    savCard.appendChild(el('div', { 'class': 'rec-stats', style: 'margin-bottom:12px' }, [
+      el('div', { 'class': 'rstat' }, [el('b', { id: 'savCigs', text: String(avoided) }), el('span', { text: 'سيجارة تم تجنّبها' })]),
+      el('div', { 'class': 'rstat' }, [el('b', { id: 'savMoney', text: (money >= 100 ? Math.round(money) : money.toFixed(1)) + ' ' + (tr.currency || 'دج') }), el('span', { text: 'المبلغ المُوفَّر' })])
+    ]));
+    var iCigs = el('input', { type: 'number', min: '0', value: String(tr.cigsPerDay || 0) });
+    var iPrice = el('input', { type: 'number', min: '0', value: String(tr.packPrice || 0) });
+    var iSize = el('input', { type: 'number', min: '1', value: String(tr.packSize || 20) });
+    var iCur = el('input', { type: 'text', maxlength: 10, value: tr.currency || 'دج' });
+    savCard.appendChild(el('div', { 'class': 'sav-grid' }, [
+      el('div', { 'class': 'field' }, [el('label', { text: 'سجائر يومياً' }), iCigs]),
+      el('div', { 'class': 'field' }, [el('label', { text: 'سعر العلبة' }), iPrice]),
+      el('div', { 'class': 'field' }, [el('label', { text: 'حجم العلبة' }), iSize]),
+      el('div', { 'class': 'field' }, [el('label', { text: 'العملة' }), iCur])
+    ]));
+    savCard.appendChild(el('button', { type: 'button', 'class': 'btn gray full sm', text: 'حفظ بيانات الحساب', onclick: function () {
+      tr.cigsPerDay = Math.max(0, +iCigs.value || 0);
+      tr.packPrice = Math.max(0, +iPrice.value || 0);
+      tr.packSize = Math.max(1, +iSize.value || 20);
+      tr.currency = iCur.value.trim() || 'دج';
+      saveRecovery();
+      showToast('تم الحفظ', 'تم تحديث حساب التوفير');
+    } }));
+  }
+
+  var milesCard = $('recMilesCard');
+  milesCard.textContent = '';
+  milesCard.appendChild(el('h2', { text: '🏆 مراحل التعافي' }));
+  var nextM = null;
+  for (var i = 0; i < MILESTONES.length; i++) if (elapsed < MILESTONES[i].ms) { nextM = MILESTONES[i]; break; }
+  if (nextM) {
+    var pct = Math.min(100, Math.round((elapsed / nextM.ms) * 100));
+    milesCard.appendChild(el('div', { 'class': 'small', text: 'الهدف القادم: ' + nextM.label + ' (' + pct + '%)' }));
+    milesCard.appendChild(el('progress', { max: nextM.ms, value: Math.min(elapsed, nextM.ms), style: 'width:100%' }));
+  } else {
+    milesCard.appendChild(el('div', { 'class': 'rec-badge', text: '🎉 أتممت جميع المراحل بفضل الله!' }));
+  }
+  var mg = el('div', { 'class': 'miles' });
+  MILESTONES.forEach(function (m) {
+    var ok = elapsed >= m.ms;
+    mg.appendChild(el('div', { 'class': 'mile' + (ok ? ' ok' : '') }, [
+      el('span', { text: ok ? '🏅' : '🔒', style: 'font-size:1.3rem' }),
+      el('div', {}, [el('b', { text: m.label }), el('small', { text: m.tip })])
+    ]));
+  });
+  milesCard.appendChild(mg);
+
+  var jCard = $('recJournalCard');
+  jCard.textContent = '';
+  jCard.appendChild(el('h2', { text: '📓 سجل التعافي والمحفّزات' }));
+  var jIn = el('input', { type: 'text', placeholder: 'اكتب ملاحظة، محفّزاً، أو لحظة قوة...', maxlength: 250, style: 'margin-bottom:8px', enterkeyhint: 'done' });
+  var jType = el('select', { 'aria-label': 'نوع السجل', style: 'flex:1;min-width:0' }, [
+    el('option', { value: 'note', text: '📝 ملاحظة' }),
+    el('option', { value: 'victory', text: '💪 انتصار على رغبة' }),
+    el('option', { value: 'urge', text: '⚠️ محفّز / رغبة' })
+  ]);
+  function addJournalEntry() {
+    var v = jIn.value.trim(); if (!v) return;
+    tr.logs.unshift({ id: Date.now(), at: Date.now(), type: jType.value, text: v });
+    saveRecovery();
+  }
+  jIn.addEventListener('keydown', function (e) { if (e.key === 'Enter') addJournalEntry(); });
+  jCard.appendChild(jIn);
+  jCard.appendChild(el('div', { 'class': 'row', style: 'flex-wrap:nowrap;align-items:center;margin-bottom:12px' }, [
+    jType,
+    el('button', { type: 'button', 'class': 'btn sm', style: 'flex-shrink:0', text: 'إضافة', onclick: addJournalEntry })
+  ]));
+  if (!tr.logs.length) {
+    jCard.appendChild(el('div', { 'class': 'small center', style: 'padding:10px 0', text: 'لا توجد ملاحظات مسجلة بعد.' }));
+  } else {
+    var icons = { victory: '💪 انتصار', urge: '⚠️ محفّز', relapse: '🔄 بداية جديدة', note: '📝 ملاحظة' };
+    tr.logs.slice(0, 30).forEach(function (lg) {
+      jCard.appendChild(el('div', { 'class': 'log-row' }, [
+        el('div', { 'class': 'lbody' }, [
+          el('div', { 'class': 'lmeta', text: (icons[lg.type] || '📝') + ' · ' + fmtDateTime(lg.at) }),
+          el('div', { 'class': 'ltxt', text: lg.text })
+        ]),
+        iconBtn('del', 'حذف', ICON_DEL, function () {
+          tr.logs = tr.logs.filter(function (x) { return x.id !== lg.id; });
+          saveRecovery();
+        })
+      ]));
+    });
+  }
+
+  updateRecClock();
+}
+
 init();
 })();
 </script>
